@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive SVG Drawing Tool</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h3>SVG Drawing Tool</h3>
+
+    <div class="toolbar">
+      <label>Stroke:</label>
+      <input type="color" id="color" value="#1e88e5"/>
+      <label>Width:</label>
+      <input type="range" id="width" min="1" max="12" value="3"/>
+      <span id="widthVal">3px</span>
+      <button id="clear">Clear</button>
+    </div>
+
+    <div class="canvas-wrap">
+      <svg id="canvas" width="100%" height="420" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-label="Drawing canvas">
+        <rect x="5" y="5" width="790" height="410" class="canvas-border" />
+        <!-- Strokes will be appended here -->
+      </svg>
+    </div>
+
+    <p class="hint">Click and drag to draw. Release mouse to end a stroke.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

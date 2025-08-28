@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+.container {
+  border: 1px solid #000;
+  padding: 16px;
+  margin: 0 auto;
+  max-width: 860px;
+}
+h3 { margin: 0 0 12px; }
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.toolbar button {
+  padding: 6px 12px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+}
+.canvas-wrap {
+  border: 1px solid #555;
+  padding: 12px;
+  background: #fff;
+}
+#canvas {
+  background: #f3f3f3;
+  display: block;
+}
+.canvas-border {
+  fill: #f3f3f3;
+  stroke: #999;
+}
+.hint { color: #555; font-size: 14px; }
